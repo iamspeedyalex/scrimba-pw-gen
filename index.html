@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Generate random passwords">
+        <meta name="author" content="thedevalex">
+        <meta name="keywords" content="HTML, CSS, JavaScript, web development">
+        <title>Random Password Generator</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    
+    <body>
+        
+        <div id="main-container">
+            <h1>Generate a random password</h1>
+            <h2>Never use an insecure password again.</h2>
+            <div class="button-slider-container">
+                <button id="generate-btn">Generate Passwords</button>
+                <input type="range" id="slider" min="5" max="18">
+            </div>
+            <hr>
+            <div class="generations">
+                <output id="pw1" ></output>
+                <output id="pw2"></output>
+            </div>
+            <div class="select-btn-container">
+                <button id="select-btn">Select a Password For Me</button>
+            </div>
+        </div>
+        
+        <script src="index.js"></script>
+    </body>
+</html>
